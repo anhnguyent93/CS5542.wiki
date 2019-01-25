@@ -1,4 +1,4 @@
-# Github - Intallation
+##  Github - Intallation
 ![Github](https://github.com/anhnguyent93/CS5542/blob/master/github.PNG)
 
 # IntelliJ - Installation
