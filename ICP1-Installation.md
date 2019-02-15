@@ -3,7 +3,7 @@
 
 ## IntelliJ - Installation
 ![IntelliJ](https://github.com/anhnguyent93/CS5542/blob/master/images/IntelliJ.PNG)
-images
+
 ## PyCharm - Installation
 ![Pycharm](https://github.com/anhnguyent93/CS5542/blob/master/images/Pycharm.PNG)
 
